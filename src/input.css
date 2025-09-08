@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components{
+    .menu-items{
+        @apply text-slate-600
+    }
+}
+.checkbox:checked ~ .navbar {
+    right: 0;
+}
